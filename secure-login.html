@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Secure Login</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="login-container">
+    <h2>Secure Portal Login</h2>
+    <form method="POST" action="/secure/login">
+      <input name="username" placeholder="Username" required>
+      <input name="password" type="password" placeholder="Password" required>
+      <button type="submit">Login</button>
+    </form>
+    <p>Use <strong>student1 / studentpass</strong> or <strong>faculty1 / facultypass</strong></p>
+    <p><a href="/">Home</a></p>
+    <p><a href="/vulnerable-login.html">Go to Vulnerable Login</a></p>
+  </div>
+</body>
+</html>
+
